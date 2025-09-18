@@ -1,0 +1,77 @@
+.movieInfoContainer {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.movieImage {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+    height: 400px;
+}
+
+.movieInfo {
+    width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: left;
+}
+
+.movieInfo p {
+    margin: 0;
+}
+
+.movieDetails {
+    display: flex;
+    flex-direction: column;
+}
+
+.movieDetails p {
+    font-size: 20px;
+    font-weight: 400;
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+
+.movieDetails ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding-inline-start: 0;
+}
+
+.link {
+    font-size: 20px;
+    font-weight: 400;
+    text-decoration: none;
+    color: black;
+}
+
+.link:hover {
+    color: rgba(247, 38, 38, 0.747);
+}
+
+.active {
+    color: rgba(247, 38, 38, 0.747);
+}
+
+.backButton {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    text-align: left;
+    font-size: 20px;
+    font-weight: 400px;
+    text-decoration: none;
+    color: black;
+    margin-bottom: 20px;
+}
+
+.backButton:hover {
+    color: rgba(247, 38, 38, 0.747);
+}

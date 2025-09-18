@@ -1,0 +1,36 @@
+.movieImage {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+    height: 150px;
+}
+
+.movieCastContainer {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 50px;
+}
+
+.movieCastListItem {
+    /*flex: 1 1 calc((100% - 100px) / 10);*/
+    width: 200px;
+    box-sizing: border-box;
+    height: 250px;
+}
+
+.movieCastList {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+}
+
+.movieCastListItem p{
+    margin: 5px;
+    font-size: 16px
+}

@@ -1,0 +1,55 @@
+.movieFormContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    margin: 20px;
+}
+
+.movieForm {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.movieInput {
+    height: 30px;
+    width: 400px;
+    border-radius: 5px;
+    border: 0.5px solid grey;
+    padding: 0;
+}
+
+.movieButton {
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    width: 60px;
+    height: 30px;
+    cursor: pointer;
+}
+
+.movieButton:hover {
+    background-color: rgb(255, 209, 206);
+    transition: all 0.3ms ease-in-out;
+}
+
+.movieLoading {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    size: 100;
+}
+
+.noP{
+    font-size: 20px;
+    font-weight: 400;
+}

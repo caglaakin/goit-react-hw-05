@@ -1,0 +1,8 @@
+.movieReviewsList{
+    display: flex;
+    flex-direction: column;
+}
+
+.movieReviewsListItem p{
+    text-align: left;
+}
